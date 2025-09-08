@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blogs</title>
+    <link rel="stylesheet" href="blogs.css">
+    <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+        
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg custom-navbar">
+  <div class="container-fluid">
+    <!-- Logo -->
+    <a class="navbar-brand" href="#">
+      <img src="assets/logo.PNG" alt="Logo" class="logo-img">
+    </a>
+
+    <!-- Toggler -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#customNav" aria-controls="customNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Nav Links + Profile -->
+    <div class="collapse navbar-collapse justify-content-center" id="customNav">
+      <ul class="navbar-nav mb-2 mb-lg-0 align-items-center">
+        <li class="nav-item">
+          <a class="nav-link"  href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link " href="aboutus.html">About Us</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="blogs.html">Blogs</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="partner.html">Become a Partner</a>
+        </li>
+        <!-- Profile icon visible inside collapse (for mobile) -->
+        <li class="nav-item d-lg-none text-center">
+          <a href="login.html">
+            <img src="assets/profileicon-image.PNG" alt="Profile" class="profile-icon">
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Profile Icon (Desktop only) -->
+    <a href="login.html" class="d-none d-lg-block">
+      <img src="assets/profileicon-image.PNG" alt="Profile" class="profile-icon">
+    </a>
+  </div>
+</nav>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<!-- ============================================================================================================== -->
+ <!-- ================= BLOG1 SECTION ================= -->
+<section class="blog1">
+  <div class="blog1-container">
+    <!-- Left side -->
+    <div class="blog1-left">
+      <h2 class="blog1-heading">Don't Just Gain <span class="blog1-white">info</span></h2>
+      <h2 class="blog1-subheading">Build <span class="blog1-green">Knowledge</span></h2>
+      <p class="blog1-text">
+        Whether you're a new investor or a market expert,  
+        we've got something for everyone at the  
+        <span class="blog1-green">TRACO</span> blog.
+      </p>
+    </div>
+
+    <!-- Right side -->
+    <div class="blog1-right">
+      <div class="blog1-circle">
+        <img src="assets/Female-CEO-Headshots-karenvaisman-photography-LosAngeles-Encino-WoodlandHills-Malibu-Calabasas-Simi-tny-2-2.jpg" alt="Blog Main" class="blog1-main-img">
+        <img src="assets/sparkling_star.png" alt="Decor 1" class="blog1-decor blog1-decor-top">
+        <img src="assets/sparkling_star.png" alt="Decor 2" class="blog1-decor blog1-decor-bottom">
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ================================================================================= -->
+ <section class="blog2">
+  <!-- Navigation -->
+  <div class="blog2-nav">
+    <div class="blog2-tab active" data-tab="stocks">Stocks</div>
+    <div class="blog2-tab" data-tab="mutual">Mutual Funds</div>
+    <div class="blog2-tab" data-tab="finance">Personal Finance</div>
+    <div class="blog2-tab" data-tab="futures">Futures & Options</div>
+    <div class="blog2-active-bg"></div>
+  </div>
+
+  <!-- Tab Content -->
+  <div class="blog2-content">
+    <!-- Stocks -->
+    <div class="blog2-cards active" id="stocks">
+      <div class="blog2-card">
+        <img src="assets/blog2.1.PNG" alt="Stock 1">
+        <div class="blog2-card-body">
+          <p class="blog2-meta">5 Mins Read · 20 May 2025</p>
+          <h3 class="blog2-title">Top 5 Performing Stock in EV Sector in India</h3>
+        </div>
+      </div>
+      <div class="blog2-card">
+        <img src="assets/blog2.2.PNG" alt="Stock 2">
+        <div class="blog2-card-body">
+          <p class="blog2-meta">4 Mins Read · 15 May 2025</p>
+          <h3 class="blog2-title">Top Rare Earth Stock in India</h3>
+        </div>
+      </div>
+      <div class="blog2-card">
+        <img src="assets/blog2.3.PNG" alt="Stock 3">
+        <div class="blog2-card-body">
+          <p class="blog2-meta">6 Mins Read · 10 May 2025</p>
+          <h3 class="blog2-title">Top 10 Blue Chip Stock to watch in july 2025</h3>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mutual Funds -->
+    <div class="blog2-cards" id="mutual">
+      <div class="blog2-card">
+        <img src="assets/blog2.4.PNG" alt="MF 1">
+        <div class="blog2-card-body">
+          <p class="blog2-meta">5 Mins Read · 12 May 2025</p>
+          <h3 class="blog2-title">Top 3 Mutual Funds for Long Term Investors</h3>
+        </div>
+      </div>
+      <div class="blog2-card">
+        <img src="assets/blog2.5.PNG" alt="MF 2">
+        <div class="blog2-card-body">
+          <p class="blog2-meta">3 Mins Read · 08 May 2025</p>
+          <h3 class="blog2-title">Best SIP Plans in 2025 for Beginners</h3>
+        </div>
+      </div>
+      <div class="blog2-card">
+        <img src="assets/blog2.6.PNG" alt="MF 3">
+        <div class="blog2-card-body">
+          <p class="blog2-meta">7 Mins Read · 05 May 2025</p>
+          <h3 class="blog2-title">Comparing Equity vs Debt Mutual Funds</h3>
+        </div>
+      </div>
+    </div>
+
+    <!-- Personal Finance -->
+    <div class="blog2-cards" id="finance">
+      <div class="blog2-card">
+        <img src="assets/blog2.7.PNG" alt="Finance 1">
+        <div class="blog2-card-body">
+          <p class="blog2-meta">4 Mins Read · 18 May 2025</p>
+          <h3 class="blog2-title">10 Money Habits to Build Wealth in 2025</h3>
+        </div>
+      </div>
+      <div class="blog2-card">
+        <img src="assets/blog2.8.PNG" alt="Finance 2">
+        <div class="blog2-card-body">
+          <p class="blog2-meta">6 Mins Read · 14 May 2025</p>
+          <h3 class="blog2-title">How to Plan for Retirement Early</h3>
+        </div>
+      </div>
+      <div class="blog2-card">
+        <img src="assets/blog2.9.PNG" alt="Finance 3">
+        <div class="blog2-card-body">
+          <p class="blog2-meta">5 Mins Read · 09 May 2025</p>
+          <h3 class="blog2-title">Emergency Fund: How Much Do You Need?</h3>
+        </div>
+      </div>
+    </div>
+
+    <!-- Futures & Options -->
+    <div class="blog2-cards" id="futures">
+      <div class="blog2-card">
+        <img src="assets/blog2.1.PNG" alt="Futures 1">
+        <div class="blog2-card-body">
+          <p class="blog2-meta">7 Mins Read · 16 May 2025</p>
+          <h3 class="blog2-title">Beginner’s Guide to Futures Trading</h3>
+        </div>
+      </div>
+      <div class="blog2-card">
+        <img src="assets/blog2.2.PNG" alt="Futures 2">
+        <div class="blog2-card-body">
+          <p class="blog2-meta">6 Mins Read · 11 May 2025</p>
+          <h3 class="blog2-title">Top Options Strategies for 2025</h3>
+        </div>
+      </div>
+      <div class="blog2-card">
+        <img src="assets/blog2.3.PNG" alt="Futures 3">
+        <div class="blog2-card-body">
+          <p class="blog2-meta">8 Mins Read · 06 May 2025</p>
+          <h3 class="blog2-title">Managing Risks in Derivatives Trading</h3>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- More Button -->
+  <div class="blog2-more">
+    <button class="blog2-btn">More <span>▼</span></button>
+  </div>
+</section>
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+  const tabs = document.querySelectorAll(".blog2-tab");
+  const cards = document.querySelectorAll(".blog2-cards");
+  const activeBg = document.querySelector(".blog2-active-bg");
+
+  tabs.forEach((tab, index) => {
+    tab.addEventListener("click", () => {
+      // Remove active state
+      tabs.forEach(t => t.classList.remove("active"));
+      cards.forEach(c => c.classList.remove("active"));
+
+      // Add active to clicked tab
+      tab.classList.add("active");
+      const target = document.getElementById(tab.dataset.tab);
+      target.classList.add("active");
+
+      // Move background
+      activeBg.style.transform = `translateX(${index * 100}%)`;
+    });
+  });
+});
+
+</script>
+<!-- ==================================================================================================== -->
+    <footer class="footer">
+    <div class="footer-wrap">
+      
+      <!-- Section 1 -->
+      <div class="footer-section">
+        <img src="assets/logo.PNG" alt="Footer Logo" class="footer-logo">
+        <div style="color: white;font-size: 20px;">Get in touch</div>
+        <div class="footer-social">
+          <img src="assets/facebook-icon.PNG" alt="Facebook">
+          <img src="assets/X-icon.PNG" alt="Twitter">
+          <img src="assets/insta-icon.PNG" alt="Instagram">
+        </div>
+      </div>
+
+      <!-- Section 2 -->
+      <div class="footer-section">
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="aboutus.html">Trade Investor</a></li>
+          <li><a href="aboutus.html">About Us</a></li>
+          <li><a href="blogs.html">Blogs</a></li>
+          <li><a href="partner.html">Become a Partner</a></li>
+        </ul>
+      </div>
+
+      <!-- Section 3 -->
+      <div class="footer-section">
+        <div class="footer-heading">Information</div>
+        <ul class="footer-links">
+          <li><a href="#">Market Explore</a></li>
+          <li><a href="#">Ready Token</a></li>
+          <li><a href="#">Main Option</a></li>
+          <li><a href="#">File Checking</a></li>
+        </ul>
+      </div>
+
+      <!-- Section 4 -->
+      <div class="footer-section">
+        <div class="footer-heading">Resources</div>
+        <ul class="footer-links">
+          <li><a href="#">FAQ's</a></li>
+          <li><a href="#">Blogs</a></li>
+          <li><a href="#">Doc</a></li>
+          <li><a href="#">Press Kit</a></li>
+        </ul>
+      </div>
+
+      <!-- Section 5 -->
+      <div class="footer-section">
+        <div style="margin-top: 15px;" class="footer-heading">Newsletter</div>
+        <div class="footer-newsletter">
+          <input type="email" placeholder="Enter Your Email" class="footer-input">
+          <button class="footer-btn">Subscribe</button>
+        </div>
+        <p class="footer-note">NFT's are Transforming the way Commerce is a Transacted.</p>
+      </div>
+
+    </div>
+  </footer>
+</body>
+</html>
